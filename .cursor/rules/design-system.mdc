@@ -32,8 +32,8 @@ Charts (Recharts hex): `@/modules/shared/utils/chart-colors` — blue scale from
 
 ## Typography
 
-- **Inter** (`font-sans`): body / UI copy everywhere
-- **Fraunces** (`font-display`): landing hero + prominent marketing titles only
+- **Inter** (`font-sans`): body / UI copy only — never titles
+- **Bricolage Grotesque** (`font-display`): landing hero + prominent marketing titles only
 
 ## UI conventions
 
