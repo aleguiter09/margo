@@ -20,19 +20,19 @@
   },
   "value": {
     "id": "how-it-works",
-    "title": "Track. Understand. Improve.",
-    "subtitle": "Three simple moves that turn everyday spending into clearer financial decisions.",
+    "title": "From daily tracking to a clearer margin",
+    "subtitle": "Turn everyday spending into financial decisions that are easier to make.",
     "pillars": {
       "track": {
-        "title": "Track",
+        "title": "Log what happens",
         "description": "Log income, expenses, and transfers across your accounts in one calm place."
       },
       "understand": {
-        "title": "Understand",
+        "title": "See where it goes",
         "description": "See cashflow and category patterns so you know where money actually goes."
       },
       "improve": {
-        "title": "Improve",
+        "title": "Improve with intention",
         "description": "Spot habits early, free up room, and steadily grow your financial margin."
       }
     }
@@ -50,7 +50,7 @@
   },
   "margin": {
     "id": "margin",
-    "title": "More clarity. More financial margin.",
+    "title": "More clarity to create financial margin",
     "body": "When spending is visible, you can choose where to cut back and where to keep room. Margo turns daily movements into a clear picture of your real margin — so you improve with intention, not guesswork.",
     "points": {
       "clarity": {

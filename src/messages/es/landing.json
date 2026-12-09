@@ -20,19 +20,19 @@
   },
   "value": {
     "id": "how-it-works",
-    "title": "Registrar. Entender. Mejorar.",
-    "subtitle": "Tres pasos simples para convertir el gasto diario en decisiones financieras más claras.",
+    "title": "Del registro diario a un margen más claro",
+    "subtitle": "Convertí el gasto del día a día en decisiones financieras más fáciles de tomar.",
     "pillars": {
       "track": {
-        "title": "Registrar",
+        "title": "Registrá lo que pasa",
         "description": "Anotá ingresos, gastos y transferencias de todas tus cuentas en un solo lugar."
       },
       "understand": {
-        "title": "Entender",
+        "title": "Entendé a dónde va",
         "description": "Mirá cashflow y patrones por categoría para saber a dónde va realmente el dinero."
       },
       "improve": {
-        "title": "Mejorar",
+        "title": "Mejorá con intención",
         "description": "Detectá hábitos a tiempo, liberá espacio y hacé crecer tu margen financiero."
       }
     }
@@ -50,7 +50,7 @@
   },
   "margin": {
     "id": "margin",
-    "title": "Más claridad. Más margen financiero.",
+    "title": "Más claridad para crear margen financiero",
     "body": "Cuando el gasto se ve con claridad, podés elegir dónde recortar y dónde dejar aire. Margo convierte tus movimientos diarios en una imagen real de tu margen — para mejorar con intención, no a ciegas.",
     "points": {
       "clarity": {
