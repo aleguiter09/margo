@@ -13,7 +13,7 @@ export async function MarginSection() {
       <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6">
         <div className="grid items-start gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:gap-16">
           <div>
-            <h2 className="max-w-lg text-2xl font-semibold tracking-tight text-foreground sm:text-3xl">
+            <h2 className="font-display max-w-lg text-2xl font-semibold tracking-tight text-foreground sm:text-3xl">
               {t("title")}
             </h2>
             <p className="mt-5 max-w-xl text-base leading-relaxed text-muted-foreground sm:text-lg">

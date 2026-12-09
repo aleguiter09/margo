@@ -32,12 +32,12 @@ Charts (Recharts hex): `@/modules/shared/utils/chart-colors` — blue scale from
 
 ## Typography
 
-- **Inter** (`font-sans`): default everywhere
-- **Space Grotesk** (`font-display`): landing hero + prominent marketing brand headings only
+- **Inter** (`font-sans`): body / UI copy everywhere
+- **Fraunces** (`font-display`): landing hero + prominent marketing titles only
 
 ## UI conventions
 
-- Radius ~8–12px (`--radius: 0.625rem`); cards may use `rounded-xl`
+- Radius scale from `--radius: 0.375rem` (sm/md/lg/xl/2xl in `@theme`); reserve larger radii for true elevation
 - Subtle 1px borders, soft shadows (`shadow-xs` / `shadow-sm`); flat UI — no heavy gradients/glass/glow
 - Buttons: `bg-primary hover:bg-primary-hover`; focus rings: `ring-ring`
 - Skeletons: `bg-muted`; page bg: `bg-surface`; cards: `bg-card`
