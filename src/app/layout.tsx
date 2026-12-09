@@ -1,5 +1,5 @@
 import "./globals.css";
-import { Inter, Space_Grotesk } from "next/font/google";
+import { Bricolage_Grotesque, Inter } from "next/font/google";
 import NextTopLoader from "nextjs-toploader";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { NextIntlClientProvider } from "next-intl";
@@ -10,9 +10,9 @@ const inter = Inter({
   variable: "--font-inter",
 });
 
-const spaceGrotesk = Space_Grotesk({
+const bricolage = Bricolage_Grotesque({
   subsets: ["latin"],
-  variable: "--font-space-grotesk",
+  variable: "--font-bricolage",
 });
 
 export const metadata = {
@@ -53,7 +53,7 @@ export default async function RootLayout({
   return (
     <html
       lang={locale}
-      className={`scroll-smooth ${inter.variable} ${spaceGrotesk.variable}`}
+      className={`scroll-smooth ${inter.variable} ${bricolage.variable}`}
     >
       <body className="font-sans antialiased bg-surface text-foreground">
         <NextTopLoader

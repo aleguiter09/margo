@@ -28,24 +28,24 @@
     --primary-muted: 221 100% 96%; /* #EAF1FF */
     --primary-highlight: 225 100% 98%; /* #F4F7FF */
 
-    /* Neutrals */
+    /* Neutrals — ink/blue-tinted (not stock slate factory) */
     --background: 0 0% 100%; /* #FFFFFF */
-    --foreground: 222 47% 11%; /* #0F172A */
-    --surface: 210 40% 98%; /* #F8FAFC */
-    --surface-hover: 210 40% 96%; /* #F1F5F9 */
+    --foreground: 224 41% 10%; /* deep ink */
+    --surface: 220 36% 97.5%; /* cool page chrome */
+    --surface-hover: 220 28% 94%;
     --card: 0 0% 100%;
-    --card-foreground: 222 47% 11%;
+    --card-foreground: 224 41% 10%;
     --popover: 0 0% 100%;
-    --popover-foreground: 222 47% 11%;
-    --secondary: 210 40% 98%;
-    --secondary-foreground: 222 47% 11%;
-    --muted: 210 40% 98%;
-    --muted-foreground: 215 16% 47%; /* #64748B */
-    --text-muted: 215 20% 65%; /* #94A3B8 */
-    --accent: 210 40% 96%;
-    --accent-foreground: 222 47% 11%;
-    --border: 214 32% 91%; /* #E2E8F0 */
-    --input: 214 32% 91%;
+    --popover-foreground: 224 41% 10%;
+    --secondary: 220 30% 96%;
+    --secondary-foreground: 224 41% 10%;
+    --muted: 220 30% 96%;
+    --muted-foreground: 220 12% 40%;
+    --text-muted: 220 10% 52%;
+    --accent: 220 28% 94%;
+    --accent-foreground: 224 41% 10%;
+    --border: 220 22% 88%;
+    --input: 220 22% 88%;
     --ring: 221 97% 54%;
 
     /* Financial semantics */
@@ -69,7 +69,8 @@
     --chart-4: 213 97% 78%; /* #93C5FD */
     --chart-5: 214 95% 87%; /* #BFDBFE */
 
-    --radius: 0.625rem;
+    /* Base radius: tight controls/surfaces; xl/2xl reserved for true elevation */
+    --radius: 0.375rem; /* 6px */
   }
 
   .dark {
@@ -79,23 +80,23 @@
     --primary-muted: 221 50% 16%;
     --primary-highlight: 222 40% 12%;
 
-    --background: 222 47% 7%;
-    --foreground: 210 40% 98%;
-    --surface: 222 40% 10%;
-    --surface-hover: 217 33% 14%;
-    --card: 222 40% 10%;
-    --card-foreground: 210 40% 98%;
-    --popover: 222 40% 10%;
-    --popover-foreground: 210 40% 98%;
-    --secondary: 217 33% 14%;
-    --secondary-foreground: 210 40% 98%;
-    --muted: 217 33% 14%;
-    --muted-foreground: 215 20% 65%;
-    --text-muted: 215 16% 47%;
-    --accent: 217 33% 14%;
-    --accent-foreground: 210 40% 98%;
-    --border: 217 33% 18%;
-    --input: 217 33% 18%;
+    --background: 224 36% 7%;
+    --foreground: 210 36% 98%;
+    --surface: 224 32% 10%;
+    --surface-hover: 222 28% 14%;
+    --card: 224 32% 10%;
+    --card-foreground: 210 36% 98%;
+    --popover: 224 32% 10%;
+    --popover-foreground: 210 36% 98%;
+    --secondary: 222 28% 14%;
+    --secondary-foreground: 210 36% 98%;
+    --muted: 222 28% 14%;
+    --muted-foreground: 220 12% 68%;
+    --text-muted: 220 10% 55%;
+    --accent: 222 28% 14%;
+    --accent-foreground: 210 36% 98%;
+    --border: 222 22% 20%;
+    --input: 222 22% 20%;
     --ring: 221 97% 60%;
 
     --success: 142 70% 42%;
@@ -138,8 +139,7 @@
 
 @theme {
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
-  --font-display: var(--font-space-grotesk), ui-sans-serif, system-ui,
-    sans-serif;
+  --font-display: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
 
   --color-background: hsl(var(--background));
   --color-foreground: hsl(var(--foreground));
@@ -182,9 +182,12 @@
   --color-chart-4: hsl(var(--chart-4));
   --color-chart-5: hsl(var(--chart-5));
 
-  --radius-lg: var(--radius);
-  --radius-md: calc(var(--radius) - 2px);
-  --radius-sm: calc(var(--radius) - 4px);
+  /* Scale tied to --radius so rounded-* keep hierarchy (not one soft card look) */
+  --radius-sm: calc(var(--radius) - 4px); /* 2px — chips, checkboxes */
+  --radius-md: calc(var(--radius) - 2px); /* 4px — buttons, inputs */
+  --radius-lg: var(--radius); /* 6px — panels, light containers */
+  --radius-xl: calc(var(--radius) + 4px); /* 10px — cards / dialogs only */
+  --radius-2xl: calc(var(--radius) + 8px); /* 14px — rare large shells */
 
   --shadow-xs: 0 1px 2px 0 rgb(15 23 42 / 0.04);
   --shadow-sm: 0 1px 2px 0 rgb(15 23 42 / 0.05),
