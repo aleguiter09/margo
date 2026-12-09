@@ -21,20 +21,12 @@
   "value": {
     "id": "how-it-works",
     "title": "From daily tracking to a clearer margin",
-    "subtitle": "Turn everyday spending into financial decisions that are easier to make.",
-    "pillars": {
-      "track": {
-        "title": "Log what happens",
-        "description": "Log income, expenses, and transfers across your accounts in one calm place."
-      },
-      "understand": {
-        "title": "See where it goes",
-        "description": "See cashflow and category patterns so you know where money actually goes."
-      },
-      "improve": {
-        "title": "Improve with intention",
-        "description": "Spot habits early, free up room, and steadily grow your financial margin."
-      }
+    "subtitle": "This is the flow inside Margo: accounts and movements together, with analytics at a glance.",
+    "flow": {
+      "primaryAlt": "Net worth and accounts view in Margo",
+      "movementsAlt": "Recent movements list in Margo",
+      "analyticsAlt": "Income, expenses, and category breakdown in Margo",
+      "caption": "You log what happens across accounts, see where money goes, and adjust habits with real data — not generic templates."
     }
   },
   "showcase": {

@@ -21,20 +21,12 @@
   "value": {
     "id": "how-it-works",
     "title": "Del registro diario a un margen más claro",
-    "subtitle": "Convertí el gasto del día a día en decisiones financieras más fáciles de tomar.",
-    "pillars": {
-      "track": {
-        "title": "Registrá lo que pasa",
-        "description": "Anotá ingresos, gastos y transferencias de todas tus cuentas en un solo lugar."
-      },
-      "understand": {
-        "title": "Entendé a dónde va",
-        "description": "Mirá cashflow y patrones por categoría para saber a dónde va realmente el dinero."
-      },
-      "improve": {
-        "title": "Mejorá con intención",
-        "description": "Detectá hábitos a tiempo, liberá espacio y hacé crecer tu margen financiero."
-      }
+    "subtitle": "Así se ve el flujo en Margo: cuentas y movimientos juntos, con el análisis a un vistazo.",
+    "flow": {
+      "primaryAlt": "Vista de patrimonio y cuentas en Margo",
+      "movementsAlt": "Lista de movimientos recientes en Margo",
+      "analyticsAlt": "Resumen de ingresos, gastos y categorías en Margo",
+      "caption": "Registrás lo que pasa en tus cuentas, ves a dónde va el dinero y ajustás hábitos con datos reales — no con plantillas genéricas."
     }
   },
   "showcase": {
