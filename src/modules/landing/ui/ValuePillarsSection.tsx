@@ -1,23 +1,9 @@
 import { getTranslations } from "next-intl/server";
-import { ArrowUpRight, Eye, ListChecks } from "lucide-react";
 
 export async function ValuePillarsSection() {
   const t = await getTranslations("landing.value");
 
-  const pillars = [
-    {
-      key: "track",
-      icon: <ListChecks className="h-5 w-5 text-primary" aria-hidden />,
-    },
-    {
-      key: "understand",
-      icon: <Eye className="h-5 w-5 text-primary" aria-hidden />,
-    },
-    {
-      key: "improve",
-      icon: <ArrowUpRight className="h-5 w-5 text-primary" aria-hidden />,
-    },
-  ] as const;
+  const pillars = ["track", "understand", "improve"] as const;
 
   return (
     <section
@@ -34,24 +20,21 @@ export async function ValuePillarsSection() {
           </p>
         </div>
 
-        <ul className="mt-14 grid gap-6 sm:grid-cols-3 sm:gap-8">
-          {pillars.map((pillar) => (
-            <li
-              key={pillar.key}
-              className="rounded-xl border border-border/80 bg-card p-6 shadow-xs"
-            >
-              <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-primary-muted">
-                {pillar.icon}
-              </div>
-              <h3 className="mt-5 text-lg font-semibold tracking-tight text-foreground">
-                {t(`pillars.${pillar.key}.title`)}
+        <ol className="mt-14 grid gap-10 sm:grid-cols-3 sm:gap-12">
+          {pillars.map((pillar, index) => (
+            <li key={pillar}>
+              <p className="font-display text-4xl font-medium tabular-nums text-primary/35">
+                {String(index + 1).padStart(2, "0")}
+              </p>
+              <h3 className="font-display mt-4 text-xl font-semibold tracking-tight text-foreground">
+                {t(`pillars.${pillar}.title`)}
               </h3>
-              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                {t(`pillars.${pillar.key}.description`)}
+              <p className="mt-2 text-sm leading-relaxed text-muted-foreground sm:text-base">
+                {t(`pillars.${pillar}.description`)}
               </p>
             </li>
           ))}
-        </ul>
+        </ol>
       </div>
     </section>
   );
