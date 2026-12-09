@@ -1,14 +1,14 @@
+import Image from "next/image";
 import Link from "next/link";
 import { getTranslations } from "next-intl/server";
 import { Button } from "@/ui/button";
-import { HeroBrandMark } from "./HeroBrandMark";
 
 export async function HeroSection() {
   const t = await getTranslations("landing");
 
   return (
-    <section className="mx-auto max-w-6xl px-4 py-20  sm:px-6">
-      <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
+    <section className="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-20">
+      <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-14">
         <div className="order-2 text-center lg:order-1 lg:text-left">
           <h1 className="font-display text-4xl font-semibold tracking-tight text-foreground sm:text-5xl lg:text-6xl lg:leading-[1.08]">
             {t("hero.headline")}
@@ -23,8 +23,15 @@ export async function HeroSection() {
           </div>
         </div>
 
-        <div className="order-1 flex justify-center lg:order-2 lg:justify-end">
-          <HeroBrandMark />
+        <div className="order-1 lg:order-2">
+          <Image
+            src="/landing/hero-dashboard.png"
+            alt={t("hero.previewLabel")}
+            width={1265}
+            height={580}
+            className="h-auto w-full rounded-xl border border-border/70 bg-background shadow-sm"
+            priority
+          />
         </div>
       </div>
     </section>
