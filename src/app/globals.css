@@ -69,7 +69,8 @@
     --chart-4: 213 97% 78%; /* #93C5FD */
     --chart-5: 214 95% 87%; /* #BFDBFE */
 
-    --radius: 0.625rem;
+    /* Base radius: tight controls/surfaces; xl/2xl reserved for true elevation */
+    --radius: 0.375rem; /* 6px */
   }
 
   .dark {
@@ -182,9 +183,12 @@
   --color-chart-4: hsl(var(--chart-4));
   --color-chart-5: hsl(var(--chart-5));
 
-  --radius-lg: var(--radius);
-  --radius-md: calc(var(--radius) - 2px);
-  --radius-sm: calc(var(--radius) - 4px);
+  /* Scale tied to --radius so rounded-* keep hierarchy (not one soft card look) */
+  --radius-sm: calc(var(--radius) - 4px); /* 2px — chips, checkboxes */
+  --radius-md: calc(var(--radius) - 2px); /* 4px — buttons, inputs */
+  --radius-lg: var(--radius); /* 6px — panels, light containers */
+  --radius-xl: calc(var(--radius) + 4px); /* 10px — cards / dialogs only */
+  --radius-2xl: calc(var(--radius) + 8px); /* 14px — rare large shells */
 
   --shadow-xs: 0 1px 2px 0 rgb(15 23 42 / 0.04);
   --shadow-sm: 0 1px 2px 0 rgb(15 23 42 / 0.05),
