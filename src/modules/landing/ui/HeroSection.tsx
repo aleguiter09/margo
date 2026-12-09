@@ -16,12 +16,9 @@ export async function HeroSection() {
           <p className="mx-auto mt-5 max-w-xl text-base leading-relaxed text-muted-foreground sm:text-lg lg:mx-0">
             {t("hero.subtitle")}
           </p>
-          <div className="mt-10 flex flex-wrap items-center justify-center gap-3 lg:justify-start">
+          <div className="mt-10 flex justify-center lg:justify-start">
             <Button size="lg" asChild>
               <Link href="/register">{t("hero.cta")}</Link>
-            </Button>
-            <Button size="lg" variant="outline" asChild>
-              <a href="#how-it-works">{t("cta.seeHow")}</a>
             </Button>
           </div>
         </div>

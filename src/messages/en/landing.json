@@ -9,14 +9,13 @@
   },
   "cta": {
     "login": "Sign in",
-    "register": "Get started free",
-    "createAccount": "Create account",
-    "seeHow": "See how it works"
+    "register": "Create free account",
+    "createAccount": "Create account"
   },
   "hero": {
     "headline": "Know where your money goes.",
     "subtitle": "Margo helps you track spending, understand your habits, and create more financial margin.",
-    "cta": "Get started",
+    "cta": "Create free account",
     "previewLabel": "Product preview"
   },
   "value": {
@@ -71,7 +70,7 @@
   "finalCta": {
     "title": "Start creating more financial margin",
     "subtitle": "Create a free account and bring your balances, movements, and spending habits into one clear view.",
-    "button": "Get started"
+    "button": "Create free account"
   },
   "footer": {
     "tagline": "Personal finance with more margin.",
