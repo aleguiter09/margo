@@ -9,33 +9,24 @@
   },
   "cta": {
     "login": "Iniciar sesión",
-    "register": "Empezar gratis",
-    "createAccount": "Crear cuenta",
-    "seeHow": "Ver cómo funciona"
+    "register": "Crear cuenta gratis",
+    "createAccount": "Crear cuenta"
   },
   "hero": {
     "headline": "Sabé a dónde va tu dinero.",
     "subtitle": "Margo te ayuda a registrar gastos, entender tus hábitos y crear más margen financiero.",
-    "cta": "Empezar",
+    "cta": "Crear cuenta gratis",
     "previewLabel": "Vista previa del producto"
   },
   "value": {
     "id": "how-it-works",
-    "title": "Registrar. Entender. Mejorar.",
-    "subtitle": "Tres pasos simples para convertir el gasto diario en decisiones financieras más claras.",
-    "pillars": {
-      "track": {
-        "title": "Registrar",
-        "description": "Anotá ingresos, gastos y transferencias de todas tus cuentas en un solo lugar."
-      },
-      "understand": {
-        "title": "Entender",
-        "description": "Mirá cashflow y patrones por categoría para saber a dónde va realmente el dinero."
-      },
-      "improve": {
-        "title": "Mejorar",
-        "description": "Detectá hábitos a tiempo, liberá espacio y hacé crecer tu margen financiero."
-      }
+    "title": "Del registro diario a un margen más claro",
+    "subtitle": "Así se ve el flujo en Margo: cuentas y movimientos juntos, con el análisis a un vistazo.",
+    "flow": {
+      "primaryAlt": "Vista de patrimonio y cuentas en Margo",
+      "movementsAlt": "Lista de movimientos recientes en Margo",
+      "analyticsAlt": "Resumen de ingresos, gastos y categorías en Margo",
+      "caption": "Registrás lo que pasa en tus cuentas, ves a dónde va el dinero y ajustás hábitos con datos reales — no con plantillas genéricas."
     }
   },
   "showcase": {
@@ -51,7 +42,7 @@
   },
   "margin": {
     "id": "margin",
-    "title": "Más claridad. Más margen financiero.",
+    "title": "Más claridad para crear margen financiero",
     "body": "Cuando el gasto se ve con claridad, podés elegir dónde recortar y dónde dejar aire. Margo convierte tus movimientos diarios en una imagen real de tu margen — para mejorar con intención, no a ciegas.",
     "points": {
       "clarity": {
@@ -71,7 +62,7 @@
   "finalCta": {
     "title": "Empezá a crear más margen financiero",
     "subtitle": "Creá una cuenta gratis y reuní saldos, movimientos y hábitos de gasto en una vista clara.",
-    "button": "Empezar"
+    "button": "Crear cuenta gratis"
   },
   "footer": {
     "tagline": "Finanzas personales con más margen.",

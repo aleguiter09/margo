@@ -1,23 +1,8 @@
+import Image from "next/image";
 import { getTranslations } from "next-intl/server";
-import { ArrowUpRight, Eye, ListChecks } from "lucide-react";
 
 export async function ValuePillarsSection() {
   const t = await getTranslations("landing.value");
-
-  const pillars = [
-    {
-      key: "track",
-      icon: <ListChecks className="h-5 w-5 text-primary" aria-hidden />,
-    },
-    {
-      key: "understand",
-      icon: <Eye className="h-5 w-5 text-primary" aria-hidden />,
-    },
-    {
-      key: "improve",
-      icon: <ArrowUpRight className="h-5 w-5 text-primary" aria-hidden />,
-    },
-  ] as const;
 
   return (
     <section
@@ -25,8 +10,8 @@ export async function ValuePillarsSection() {
       className="scroll-mt-20 border-t border-border/70 bg-background"
     >
       <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6">
-        <div className="mx-auto max-w-2xl text-center">
-          <h2 className="text-2xl font-semibold tracking-tight text-foreground sm:text-3xl">
+        <div className="max-w-2xl">
+          <h2 className="font-display text-2xl font-semibold tracking-tight text-foreground sm:text-3xl">
             {t("title")}
           </h2>
           <p className="mt-3 text-base leading-relaxed text-muted-foreground sm:text-lg">
@@ -34,24 +19,36 @@ export async function ValuePillarsSection() {
           </p>
         </div>
 
-        <ul className="mt-14 grid gap-6 sm:grid-cols-3 sm:gap-8">
-          {pillars.map((pillar) => (
-            <li
-              key={pillar.key}
-              className="rounded-xl border border-border/80 bg-card p-6 shadow-xs"
-            >
-              <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-primary-muted">
-                {pillar.icon}
-              </div>
-              <h3 className="mt-5 text-lg font-semibold tracking-tight text-foreground">
-                {t(`pillars.${pillar.key}.title`)}
-              </h3>
-              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-                {t(`pillars.${pillar.key}.description`)}
-              </p>
-            </li>
-          ))}
-        </ul>
+        <figure className="mt-10">
+          <div className="grid gap-4 lg:grid-cols-[1.4fr_1fr] lg:gap-5">
+            <Image
+              src="/landing/hero-dashboard.png"
+              alt={t("flow.primaryAlt")}
+              width={1265}
+              height={580}
+              className="h-auto w-full rounded-lg border border-border/70 bg-background shadow-xs"
+            />
+            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-1">
+              <Image
+                src="/landing/showcase-movements.png"
+                alt={t("flow.movementsAlt")}
+                width={372}
+                height={383}
+                className="h-auto w-full rounded-lg border border-border/70 bg-background shadow-xs"
+              />
+              <Image
+                src="/landing/showcase-analytics.png"
+                alt={t("flow.analyticsAlt")}
+                width={372}
+                height={383}
+                className="h-auto w-full rounded-lg border border-border/70 bg-background shadow-xs"
+              />
+            </div>
+          </div>
+          <figcaption className="mt-5 max-w-2xl text-sm leading-relaxed text-muted-foreground sm:text-base">
+            {t("flow.caption")}
+          </figcaption>
+        </figure>
       </div>
     </section>
   );

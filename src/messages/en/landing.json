@@ -9,33 +9,24 @@
   },
   "cta": {
     "login": "Sign in",
-    "register": "Get started free",
-    "createAccount": "Create account",
-    "seeHow": "See how it works"
+    "register": "Create free account",
+    "createAccount": "Create account"
   },
   "hero": {
     "headline": "Know where your money goes.",
     "subtitle": "Margo helps you track spending, understand your habits, and create more financial margin.",
-    "cta": "Get started",
+    "cta": "Create free account",
     "previewLabel": "Product preview"
   },
   "value": {
     "id": "how-it-works",
-    "title": "Track. Understand. Improve.",
-    "subtitle": "Three simple moves that turn everyday spending into clearer financial decisions.",
-    "pillars": {
-      "track": {
-        "title": "Track",
-        "description": "Log income, expenses, and transfers across your accounts in one calm place."
-      },
-      "understand": {
-        "title": "Understand",
-        "description": "See cashflow and category patterns so you know where money actually goes."
-      },
-      "improve": {
-        "title": "Improve",
-        "description": "Spot habits early, free up room, and steadily grow your financial margin."
-      }
+    "title": "From daily tracking to a clearer margin",
+    "subtitle": "This is the flow inside Margo: accounts and movements together, with analytics at a glance.",
+    "flow": {
+      "primaryAlt": "Net worth and accounts view in Margo",
+      "movementsAlt": "Recent movements list in Margo",
+      "analyticsAlt": "Income, expenses, and category breakdown in Margo",
+      "caption": "You log what happens across accounts, see where money goes, and adjust habits with real data — not generic templates."
     }
   },
   "showcase": {
@@ -51,7 +42,7 @@
   },
   "margin": {
     "id": "margin",
-    "title": "More clarity. More financial margin.",
+    "title": "More clarity to create financial margin",
     "body": "When spending is visible, you can choose where to cut back and where to keep room. Margo turns daily movements into a clear picture of your real margin — so you improve with intention, not guesswork.",
     "points": {
       "clarity": {
@@ -71,7 +62,7 @@
   "finalCta": {
     "title": "Start creating more financial margin",
     "subtitle": "Create a free account and bring your balances, movements, and spending habits into one clear view.",
-    "button": "Get started"
+    "button": "Create free account"
   },
   "footer": {
     "tagline": "Personal finance with more margin.",

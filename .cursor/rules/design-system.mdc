@@ -37,7 +37,7 @@ Charts (Recharts hex): `@/modules/shared/utils/chart-colors` — scale from bran
 
 ## UI conventions
 
-- Radius ~14px (`--radius: 0.875rem`); cards may use `rounded-xl`
+- Radius scale from `--radius: 0.375rem` (sm/md/lg/xl/2xl in `@theme`); reserve larger radii for true elevation
 - Subtle 1px borders, soft shadows (`shadow-xs` / `shadow-sm`); flat UI — no heavy gradients/glass/glow
 - Buttons: `bg-primary hover:bg-primary-hover`; focus rings: `ring-ring`
 - Skeletons: `bg-muted`; page bg: `bg-surface`; cards: `bg-card`

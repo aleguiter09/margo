@@ -1,8 +1,26 @@
+import Image from "next/image";
 import { getTranslations } from "next-intl/server";
-import { AccountsPreviewMock } from "./mocks/AccountsPreviewMock";
-import { AnalyticsPreviewMock } from "./mocks/AnalyticsPreviewMock";
-import { HeroDashboardMock } from "./mocks/HeroDashboardMock";
-import { MovementsPreviewMock } from "./mocks/MovementsPreviewMock";
+
+const SHOWCASES = [
+  {
+    key: "accounts",
+    src: "/landing/showcase-accounts.png",
+    width: 372,
+    height: 383,
+  },
+  {
+    key: "movements",
+    src: "/landing/showcase-movements.png",
+    width: 372,
+    height: 383,
+  },
+  {
+    key: "analytics",
+    src: "/landing/showcase-analytics.png",
+    width: 372,
+    height: 383,
+  },
+] as const;
 
 export async function ProductShowcaseSection() {
   const t = await getTranslations("landing.showcase");
@@ -14,7 +32,7 @@ export async function ProductShowcaseSection() {
     >
       <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6">
         <div className="mx-auto max-w-2xl text-center">
-          <h2 className="text-2xl font-semibold tracking-tight text-foreground sm:text-3xl">
+          <h2 className="font-display text-2xl font-semibold tracking-tight text-foreground sm:text-3xl">
             {t("title")}
           </h2>
           <p className="mt-3 text-base leading-relaxed text-muted-foreground sm:text-lg">
@@ -22,11 +40,22 @@ export async function ProductShowcaseSection() {
           </p>
         </div>
 
-        <div className="mt-10 grid gap-6 md:grid-cols-3">
-          <AccountsPreviewMock />
-          <MovementsPreviewMock />
-          <AnalyticsPreviewMock />
-        </div>
+        <ul className="mt-10 grid gap-8 md:grid-cols-3">
+          {SHOWCASES.map((item) => (
+            <li key={item.key} className="flex flex-col gap-3">
+              <Image
+                src={item.src}
+                alt={t(`labels.${item.key}`)}
+                width={item.width}
+                height={item.height}
+                className="h-auto w-full rounded-lg border border-border/70 bg-background shadow-xs"
+              />
+              <p className="text-sm font-medium text-foreground">
+                {t(`labels.${item.key}`)}
+              </p>
+            </li>
+          ))}
+        </ul>
       </div>
     </section>
   );
