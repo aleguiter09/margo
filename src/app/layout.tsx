@@ -1,18 +1,18 @@
 import "./globals.css";
-import { Inter, Space_Grotesk } from "next/font/google";
+import { Bricolage_Grotesque, Plus_Jakarta_Sans } from "next/font/google";
 import NextTopLoader from "nextjs-toploader";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { NextIntlClientProvider } from "next-intl";
 import { getLocale } from "next-intl/server";
 
-const inter = Inter({
+const plusJakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
-  variable: "--font-inter",
+  variable: "--font-plus-jakarta",
 });
 
-const spaceGrotesk = Space_Grotesk({
+const bricolageGrotesque = Bricolage_Grotesque({
   subsets: ["latin"],
-  variable: "--font-space-grotesk",
+  variable: "--font-bricolage-grotesque",
 });
 
 export const metadata = {
@@ -53,11 +53,11 @@ export default async function RootLayout({
   return (
     <html
       lang={locale}
-      className={`scroll-smooth ${inter.variable} ${spaceGrotesk.variable}`}
+      className={`scroll-smooth ${plusJakarta.variable} ${bricolageGrotesque.variable}`}
     >
       <body className="font-sans antialiased bg-surface text-foreground">
         <NextTopLoader
-          color="#155DFC"
+          color="#0969C7"
           initialPosition={0.1}
           crawlSpeed={200}
           height={5}

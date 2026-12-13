@@ -11,9 +11,9 @@ Source of truth: `src/app/globals.css` (`:root` / `.dark` + `@theme`). Prefer se
 
 | Token | Use |
 |-------|-----|
-| `primary` / `primary-hover` / `primary-muted` / `primary-highlight` | Brand #155DFC, hover, subtle fills |
-| `background` | Elevated white surfaces / cards |
-| `surface` | Page chrome (`body`) |
+| `primary` / `primary-hover` / `primary-muted` / `primary-highlight` | Brand #0969C7, hover, subtle fills |
+| `background` | Elevated warm white surfaces / cards |
+| `surface` | Page chrome (`body`) — warm stone |
 | `foreground` / `muted-foreground` / `text-muted` | Text hierarchy |
 | `border` / `input` / `ring` | Borders and focus |
 
@@ -21,23 +21,23 @@ Source of truth: `src/app/globals.css` (`:root` / `.dark` + `@theme`). Prefer se
 
 | Token | Meaning |
 |-------|---------|
-| `income` / `success` | Income, positive, success (#16A34A) |
-| `expense` / `destructive` | Expenses, errors, destructive (#EF4444) |
-| `transfer` | Transfers (#8B5CF6) |
-| `warning` | Warnings (#F59E0B) |
+| `income` / `success` | Income, positive, success (#218F5A) |
+| `expense` / `destructive` | Expenses, errors, destructive (#E53E3E) |
+| `transfer` | Transfers (#7C5CBF) |
+| `warning` | Warnings (#D97706) |
 
 Amounts: use `getMovementAmountClass(type)` or `getSignedAmountClass(amount)` from `@/modules/shared/utils/movement-amount-class`.
 
-Charts (Recharts hex): `@/modules/shared/utils/chart-colors` — blue scale from brand; reserve green/red/purple/amber for semantics only.
+Charts (Recharts hex): `@/modules/shared/utils/chart-colors` — scale from brand; reserve green/red/purple/amber for semantics only.
 
 ## Typography
 
-- **Inter** (`font-sans`): default everywhere
-- **Space Grotesk** (`font-display`): landing hero + prominent marketing brand headings only
+- **Plus Jakarta Sans** (`font-sans`): body / UI running text
+- **Bricolage Grotesque** (`font-display`): titles (`h1`–`h3`) and marketing display headings
 
 ## UI conventions
 
-- Radius ~8–12px (`--radius: 0.625rem`); cards may use `rounded-xl`
+- Radius ~14px (`--radius: 0.875rem`); cards may use `rounded-xl`
 - Subtle 1px borders, soft shadows (`shadow-xs` / `shadow-sm`); flat UI — no heavy gradients/glass/glow
 - Buttons: `bg-primary hover:bg-primary-hover`; focus rings: `ring-ring`
 - Skeletons: `bg-muted`; page bg: `bg-surface`; cards: `bg-card`
