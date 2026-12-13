@@ -5,16 +5,9 @@ import { LandingFooter } from "../ui/LandingFooter";
 import { LandingHeader } from "../ui/LandingHeader";
 import { MarginSection } from "../ui/MarginSection";
 import { ProductShowcaseSection } from "../ui/ProductShowcaseSection";
-import { ValuePillarsSection } from "../ui/ValuePillarsSection";
 
 export async function LandingPage() {
   const t = await getTranslations("landing");
-
-  const navItems = [
-    { href: "#how-it-works", label: t("nav.value") },
-    { href: "#product", label: t("nav.product") },
-    { href: "#margin", label: t("nav.margin") },
-  ] as const;
 
   return (
     <>
@@ -24,14 +17,13 @@ export async function LandingPage() {
         registerLabel={t("cta.register")}
         openMenuLabel={t("nav.openMenu")}
       />
-      <main>
+      <main id="top">
         <HeroSection />
-        <ValuePillarsSection />
         <ProductShowcaseSection />
         <MarginSection />
         <FinalCtaSection />
       </main>
-      <LandingFooter navItems={[...navItems]} />
+      <LandingFooter />
     </>
   );
 }

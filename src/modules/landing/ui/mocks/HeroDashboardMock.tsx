@@ -1,76 +1,122 @@
-import { getTranslations } from "next-intl/server";
+import { getFormatter, getLocale, getTranslations } from "next-intl/server";
 import { Card } from "@/ui/card";
+import { formatCurrency } from "@/modules/shared/utils/formatCurrency";
+import { MockMovementRow } from "./MockMovementRow";
 
 export async function HeroDashboardMock() {
-  const t = await getTranslations("landing.mocks");
+  const [locale, format, tDashboard, tCategories, tLanding] = await Promise.all([
+    getLocale(),
+    getFormatter(),
+    getTranslations("dashboard"),
+    getTranslations("categories"),
+    getTranslations("landing.mocks"),
+  ]);
+
+  const date = format.dateTime(new Date("2026-12-05"), {
+    year: "numeric",
+    month: "long",
+    day: "numeric",
+  });
+
+  const accounts = [
+    { name: tLanding("checking"), balance: 4320 },
+    { name: tLanding("savings"), balance: 12100 },
+    { name: tLanding("cash"), balance: 2500 },
+  ];
 
   return (
-    <div
-      aria-hidden="true"
-      className="rounded-2xl border border-border/80 bg-background p-3 shadow-xs sm:p-5"
-    >
-      <Card className="mb-3 border-b-4 border-b-primary px-4 py-4 shadow-xs">
-        <p className="text-xs font-medium uppercase tracking-wide text-muted-foreground">
-          {t("balance")}
-        </p>
-        <p className="mt-1 text-2xl font-semibold tabular-nums text-foreground sm:text-3xl">
-          12.450,00
-        </p>
-        <div className="mt-4 grid grid-cols-2 gap-3 text-sm">
-          <div className="rounded-lg bg-primary-muted/60 px-3 py-2">
-            <p className="text-muted-foreground">{t("income")}</p>
-            <p className="mt-0.5 font-medium tabular-nums text-income">+3.200</p>
+    <div aria-hidden="true" className="mx-auto w-full max-w-sm">
+      <Card className="mb-4 border-b-4 border-b-primary px-4 py-3">
+        <div className="flex flex-col divide-y">
+          <div className="pb-2">
+            <p className="text-xs font-medium text-muted-foreground">
+              {tDashboard("balanceAllAccounts")}
+            </p>
+            <p className="text-2xl font-bold tabular-nums">
+              {formatCurrency(locale, 18920, 2)}
+            </p>
           </div>
-          <div className="rounded-lg bg-surface px-3 py-2">
-            <p className="text-muted-foreground">{t("expense")}</p>
-            <p className="mt-0.5 font-medium tabular-nums text-expense">−1.850</p>
+
+          <div className="grid grid-cols-2 gap-4 py-2">
+            <div>
+              <p className="text-xs text-muted-foreground">
+                {tDashboard("monthIncomes")}
+              </p>
+              <p className="text-base font-semibold tabular-nums text-income">
+                {formatCurrency(locale, 3200, 2)}
+              </p>
+            </div>
+            <div>
+              <p className="text-xs text-muted-foreground">
+                {tDashboard("monthExpenses")}
+              </p>
+              <p className="text-base font-semibold tabular-nums text-expense">
+                {formatCurrency(locale, 1850, 2)}
+              </p>
+            </div>
+          </div>
+
+          <div className="pt-2">
+            <p className="py-1 text-xs font-medium text-muted-foreground">
+              {tDashboard("accounts")}
+            </p>
+            <div className="flex flex-col gap-1.5 pt-1">
+              {accounts.map((account) => (
+                <div
+                  key={account.name}
+                  className="flex justify-between gap-2"
+                >
+                  <p className="mb-0 text-xs text-muted-foreground">
+                    {account.name}
+                  </p>
+                  <p className="text-xs font-medium tabular-nums">
+                    {formatCurrency(locale, account.balance, 2)}
+                  </p>
+                </div>
+              ))}
+            </div>
           </div>
         </div>
       </Card>
 
-      <div className="grid gap-3 sm:grid-cols-2">
-        <Card className="px-4 py-3 shadow-xs">
-          <p className="mb-2 text-sm font-semibold">{t("recent")}</p>
-          <ul className="space-y-2 text-sm">
-            <li className="flex items-center justify-between gap-3">
-              <span className="truncate text-foreground">{t("salary")}</span>
-              <span className="shrink-0 font-medium tabular-nums text-income">
-                +2.800
-              </span>
-            </li>
-            <li className="flex items-center justify-between gap-3">
-              <span className="truncate text-foreground">{t("groceries")}</span>
-              <span className="shrink-0 font-medium tabular-nums text-expense">
-                −64,50
-              </span>
-            </li>
-            <li className="flex items-center justify-between gap-3">
-              <span className="truncate text-foreground">{t("transfer")}</span>
-              <span className="shrink-0 font-medium tabular-nums text-transfer">
-                500
-              </span>
-            </li>
-          </ul>
-        </Card>
-
-        <Card className="px-4 py-3 shadow-xs">
-          <p className="text-xs font-medium uppercase tracking-wide text-muted-foreground">
-            {t("netWorth")}
-          </p>
-          <p className="mt-1 text-xl font-semibold tabular-nums text-foreground">
-            18.920,00
-          </p>
-          <div className="mt-4 flex h-16 items-end gap-1.5">
-            {[36, 44, 40, 52, 48, 62, 70].map((height, index) => (
-              <div
-                key={index}
-                className="flex-1 rounded-t-sm bg-primary/25 last:bg-primary"
-                style={{ height: `${height}%` }}
-              />
-            ))}
-          </div>
-        </Card>
-      </div>
+      <Card className="mb-4 py-2 pl-4 pr-3 shadow-sm">
+        <p className="mb-2 font-semibold">{tDashboard("lastMovements")}</p>
+        <div className="flex flex-col">
+          <MockMovementRow
+            description={tLanding("salary")}
+            category={tCategories("salary")}
+            amount={2800}
+            type="income"
+            icon="salary"
+            color="green"
+            date={date}
+            locale={locale}
+          />
+          <MockMovementRow
+            description={tLanding("groceries")}
+            category={tCategories("market")}
+            amount={64.5}
+            type="expense"
+            icon="market"
+            color="orange"
+            date={date}
+            locale={locale}
+          />
+          <MockMovementRow
+            description={tLanding("transfer")}
+            category={tCategories("transfer")}
+            amount={500}
+            type="transfer"
+            icon="transfer"
+            color="violet"
+            date={date}
+            locale={locale}
+          />
+        </div>
+        <p className="mb-1 mt-3 text-center font-semibold text-primary">
+          {tDashboard("seeAll")}
+        </p>
+      </Card>
     </div>
   );
 }
