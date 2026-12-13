@@ -1,5 +1,7 @@
-import Image from "next/image";
 import { getTranslations } from "next-intl/server";
+import { AnalyticsPreviewMock } from "./mocks/AnalyticsPreviewMock";
+import { HeroDashboardMock } from "./mocks/HeroDashboardMock";
+import { MovementsPreviewMock } from "./mocks/MovementsPreviewMock";
 
 export async function ValuePillarsSection() {
   const t = await getTranslations("landing.value");
@@ -21,28 +23,16 @@ export async function ValuePillarsSection() {
 
         <figure className="mt-10">
           <div className="grid gap-4 lg:grid-cols-[1.4fr_1fr] lg:gap-5">
-            <Image
-              src="/landing/hero-dashboard.png"
-              alt={t("flow.primaryAlt")}
-              width={1265}
-              height={580}
-              className="h-auto w-full rounded-lg border border-border/70 bg-background shadow-xs"
-            />
+            <div aria-label={t("flow.primaryAlt")}>
+              <HeroDashboardMock />
+            </div>
             <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-1">
-              <Image
-                src="/landing/showcase-movements.png"
-                alt={t("flow.movementsAlt")}
-                width={372}
-                height={383}
-                className="h-auto w-full rounded-lg border border-border/70 bg-background shadow-xs"
-              />
-              <Image
-                src="/landing/showcase-analytics.png"
-                alt={t("flow.analyticsAlt")}
-                width={372}
-                height={383}
-                className="h-auto w-full rounded-lg border border-border/70 bg-background shadow-xs"
-              />
+              <div aria-label={t("flow.movementsAlt")}>
+                <MovementsPreviewMock />
+              </div>
+              <div aria-label={t("flow.analyticsAlt")}>
+                <AnalyticsPreviewMock />
+              </div>
             </div>
           </div>
           <figcaption className="mt-5 max-w-2xl text-sm leading-relaxed text-muted-foreground sm:text-base">

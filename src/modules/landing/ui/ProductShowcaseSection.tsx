@@ -1,25 +1,12 @@
-import Image from "next/image";
 import { getTranslations } from "next-intl/server";
+import { AccountsPreviewMock } from "./mocks/AccountsPreviewMock";
+import { AnalyticsPreviewMock } from "./mocks/AnalyticsPreviewMock";
+import { MovementsPreviewMock } from "./mocks/MovementsPreviewMock";
 
 const SHOWCASES = [
-  {
-    key: "accounts",
-    src: "/landing/showcase-accounts.png",
-    width: 372,
-    height: 383,
-  },
-  {
-    key: "movements",
-    src: "/landing/showcase-movements.png",
-    width: 372,
-    height: 383,
-  },
-  {
-    key: "analytics",
-    src: "/landing/showcase-analytics.png",
-    width: 372,
-    height: 383,
-  },
+  { key: "accounts", Mock: AccountsPreviewMock },
+  { key: "movements", Mock: MovementsPreviewMock },
+  { key: "analytics", Mock: AnalyticsPreviewMock },
 ] as const;
 
 export async function ProductShowcaseSection() {
@@ -40,18 +27,12 @@ export async function ProductShowcaseSection() {
           </p>
         </div>
 
-        <ul className="mt-10 grid gap-8 md:grid-cols-3">
-          {SHOWCASES.map((item) => (
-            <li key={item.key} className="flex flex-col gap-3">
-              <Image
-                src={item.src}
-                alt={t(`labels.${item.key}`)}
-                width={item.width}
-                height={item.height}
-                className="h-auto w-full rounded-lg border border-border/70 bg-background shadow-xs"
-              />
+        <ul className="mt-10 grid gap-6 md:grid-cols-3">
+          {SHOWCASES.map(({ key, Mock }) => (
+            <li key={key} className="flex flex-col gap-3">
+              <Mock />
               <p className="text-sm font-medium text-foreground">
-                {t(`labels.${item.key}`)}
+                {t(`labels.${key}`)}
               </p>
             </li>
           ))}

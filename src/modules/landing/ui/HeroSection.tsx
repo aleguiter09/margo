@@ -1,7 +1,7 @@
-import Image from "next/image";
 import Link from "next/link";
 import { getTranslations } from "next-intl/server";
 import { Button } from "@/ui/button";
+import { HeroDashboardMock } from "./mocks/HeroDashboardMock";
 
 export async function HeroSection() {
   const t = await getTranslations("landing");
@@ -23,15 +23,8 @@ export async function HeroSection() {
           </div>
         </div>
 
-        <div className="order-1 lg:order-2">
-          <Image
-            src="/landing/hero-dashboard.png"
-            alt={t("hero.previewLabel")}
-            width={1265}
-            height={580}
-            className="h-auto w-full rounded-xl border border-border/70 bg-background shadow-sm"
-            priority
-          />
+        <div className="order-1 lg:order-2" aria-label={t("hero.previewLabel")}>
+          <HeroDashboardMock />
         </div>
       </div>
     </section>
