@@ -1,62 +1,31 @@
 {
   "brand": "Margo",
   "nav": {
-    "value": "How it works",
-    "product": "Product",
-    "margin": "Margin",
-    "openMenu": "Open menu",
-    "closeMenu": "Close menu"
+    "openMenu": "Open menu"
   },
   "cta": {
     "login": "Sign in",
-    "register": "Get started free",
-    "createAccount": "Create account",
-    "seeHow": "See how it works"
+    "register": "Create free account",
+    "createAccount": "Create account"
   },
   "hero": {
     "headline": "Know where your money goes.",
     "subtitle": "Margo helps you track spending, understand your habits, and create more financial margin.",
-    "cta": "Get started",
+    "cta": "Create free account",
     "previewLabel": "Product preview"
-  },
-  "value": {
-    "id": "how-it-works",
-    "title": "Track. Understand. Improve.",
-    "subtitle": "Three simple moves that turn everyday spending into clearer financial decisions.",
-    "pillars": {
-      "track": {
-        "title": "Track",
-        "description": "Log income, expenses, and transfers across your accounts in one calm place."
-      },
-      "understand": {
-        "title": "Understand",
-        "description": "See cashflow and category patterns so you know where money actually goes."
-      },
-      "improve": {
-        "title": "Improve",
-        "description": "Spot habits early, free up room, and steadily grow your financial margin."
-      }
-    }
   },
   "showcase": {
     "id": "product",
-    "title": "Your finances, clearly organized",
-    "subtitle": "Dashboard, accounts, movements, and analytics — designed to stay readable, not cluttered.",
-    "labels": {
-      "dashboard": "Dashboard",
-      "accounts": "Accounts",
-      "movements": "Movements",
-      "analytics": "Analytics"
-    }
+    "title": "Accounts, movements, and analytics"
   },
   "margin": {
     "id": "margin",
-    "title": "More clarity. More financial margin.",
-    "body": "When spending is visible, you can choose where to cut back and where to keep room. Margo turns daily movements into a clear picture of your real margin — so you improve with intention, not guesswork.",
+    "title": "Real data, so you can keep margin",
+    "body": "When spending is visible, you choose where to cut and where to leave room. Margo turns daily movements into a picture of your margin — so you adjust with intention.",
     "points": {
       "clarity": {
         "title": "See spending without noise",
-        "description": "Balances, categories, and cashflow stay in one view you can trust."
+        "description": "Balances, categories, and cashflow in one view you can trust."
       },
       "habits": {
         "title": "Recognize habits faster",
@@ -69,33 +38,23 @@
     }
   },
   "finalCta": {
-    "title": "Start creating more financial margin",
-    "subtitle": "Create a free account and bring your balances, movements, and spending habits into one clear view.",
-    "button": "Get started"
+    "title": "Start with a free account",
+    "button": "Create free account"
   },
   "footer": {
     "tagline": "Personal finance with more margin.",
-    "product": "Product",
     "account": "Account",
     "legal": "Legal",
     "privacy": "Privacy",
     "terms": "Terms"
   },
   "mocks": {
-    "balance": "Balance",
-    "income": "Income",
-    "expense": "Expenses",
-    "netWorth": "Net worth",
-    "accounts": "Accounts",
-    "recent": "Recent movements",
     "salary": "Salary",
     "groceries": "Groceries",
     "transfer": "Transfer",
     "checking": "Checking",
     "savings": "Savings",
     "cash": "Cash",
-    "food": "Food",
-    "transport": "Transport",
-    "housing": "Housing"
+    "housing": "Rent"
   }
 }

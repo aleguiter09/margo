@@ -1,24 +1,21 @@
 import Link from "next/link";
 import { getTranslations } from "next-intl/server";
 import { Button } from "@/ui/button";
+import { StickySectionRule } from "./StickySectionRule";
 
 export async function FinalCtaSection() {
   const t = await getTranslations("landing");
 
   return (
-    <section className="border-t border-border/70 bg-surface">
-      <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6">
-        <div className="mx-auto max-w-2xl text-center">
-          <h2 className="text-2xl font-semibold tracking-tight text-foreground sm:text-3xl">
-            {t("finalCta.title")}
-          </h2>
-          <p className="mx-auto mt-4 max-w-lg text-base leading-relaxed text-muted-foreground sm:text-lg">
-            {t("finalCta.subtitle")}
-          </p>
-          <Button size="lg" className="mt-8" asChild>
-            <Link href="/register">{t("finalCta.button")}</Link>
-          </Button>
-        </div>
+    <section className="bg-background">
+      <StickySectionRule />
+      <div className="mx-auto flex max-w-6xl flex-col items-center gap-6 px-4 py-12 sm:flex-row sm:justify-between sm:px-6">
+        <h2 className="font-display text-center text-2xl font-semibold tracking-tight text-foreground sm:text-left sm:text-3xl">
+          {t("finalCta.title")}
+        </h2>
+        <Button size="lg" asChild>
+          <Link href="/register">{t("finalCta.button")}</Link>
+        </Button>
       </div>
     </section>
   );
